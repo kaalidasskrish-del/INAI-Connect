@@ -7,7 +7,11 @@
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "automatic",
     "scheme": "inai",
-    "splash": { "image": "./assets/splash.png", "resizeMode": "contain", "backgroundColor": "#0B1026" },
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0B1026"
+    },
     "ios": {
       "supportsTablet": true,
       "bundleIdentifier": "com.krish.inai",
@@ -20,14 +24,26 @@
     "android": {
       "package": "com.krish.inai",
       "versionCode": 1,
-      "adaptiveIcon": { "foregroundImage": "./assets/adaptive-icon.png", "backgroundColor": "#0B1026" },
-      "permissions": ["RECORD_AUDIO"]
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#0B1026"
+      },
+      "permissions": [
+        "RECORD_AUDIO"
+      ]
     },
-    "web": { "bundler": "metro", "output": "static", "favicon": "./assets/favicon.png" },
-    "plugins": ["expo-router", "expo-font"],
-    "experiments": { "typedRoutes": true },
+    "web": {
+      "bundler": "metro",
+      "output": "static",
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-font"
+    ],
     "extra": {
-      "eas": { "projectId": "REPLACE_WITH_YOUR_EAS_PROJECT_ID" },
+      "eas": {
+        "projectId": "REPLACE_WITH_YOUR_EAS_PROJECT_ID"
+      },
       "ownerNote": "by Krish"
     }
   }
