@@ -1,0 +1,34 @@
+{
+  "expo": {
+    "name": "INAI",
+    "slug": "inai",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "scheme": "inai",
+    "splash": { "image": "./assets/splash.png", "resizeMode": "contain", "backgroundColor": "#0B1026" },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.krish.inai",
+      "buildNumber": "1",
+      "infoPlist": {
+        "NSMicrophoneUsageDescription": "INAI uses the microphone for voice billing when you tap the mic button.",
+        "NSSpeechRecognitionUsageDescription": "INAI uses speech recognition to turn spoken items into bills."
+      }
+    },
+    "android": {
+      "package": "com.krish.inai",
+      "versionCode": 1,
+      "adaptiveIcon": { "foregroundImage": "./assets/adaptive-icon.png", "backgroundColor": "#0B1026" },
+      "permissions": ["RECORD_AUDIO"]
+    },
+    "web": { "bundler": "metro", "output": "static", "favicon": "./assets/favicon.png" },
+    "plugins": ["expo-router", "expo-font"],
+    "experiments": { "typedRoutes": true },
+    "extra": {
+      "eas": { "projectId": "REPLACE_WITH_YOUR_EAS_PROJECT_ID" },
+      "ownerNote": "by Krish"
+    }
+  }
+}
